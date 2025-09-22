@@ -1,4 +1,4 @@
-# FinanceControl (C# / .NET 8 / EF Core / SQLite)
+# FinanceControl
 
 Aplicação Console para controle de despesas, desenvolvida em C#, como parte da Sprint 3.
 
